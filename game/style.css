@@ -1,0 +1,39 @@
+/* Lullock — Moonwheel. A still, dark page: the canvas is the whole room,
+   and everything else is kept out of the player's way. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #070b1d;
+  overflow: hidden;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #070b1d;
+}
+
+#night {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: grab;
+}
+
+#night:active {
+  cursor: grabbing;
+}
+
+#fallback {
+  display: none;
+  color: #cfd6f2;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
